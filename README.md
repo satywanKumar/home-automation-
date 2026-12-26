@@ -80,7 +80,7 @@ the corresponding relay card automatically upgrades its badge from **SENT** to *
 
 1. Install the latest stable **Android Studio**.
 2. Select **File → Open** and choose the root directory of this repository.
-3. Let Gradle sync automatically (uses **JDK 17** and the included Gradle wrapper).
+3. Let Gradle sync automatically (uses **JDK 21** and the included Gradle wrapper).
 4. Connect an Android device with USB debugging enabled and click **Run ▶**.
 
 ---
