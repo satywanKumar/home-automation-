@@ -1,0 +1,6 @@
+{
+  "name": "SBS Bluetooth Home Automation",
+  "description": "Control a 4-channel Arduino relay module via HC-05 Bluetooth Classic (SPP).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

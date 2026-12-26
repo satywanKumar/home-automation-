@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">SBS Bluetooth Home Automation</string>
+    <string name="dashboard_title">SBS Home Automation</string>
+    <string name="dashboard_subtitle">Smart Bluetooth Control System</string>
+    <string name="cd_app_logo">SBS Bluetooth Home Automation logo</string>
+    <string name="cd_hero_banner">Smart home circuit background</string>
+    <string name="cd_empty_bluetooth">No paired Bluetooth devices illustration</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_refresh_devices">Refresh paired Bluetooth devices</string>
+    <string name="cd_activity_log">Open command activity log</string>
+    <string name="cd_safety_info">View electrical safety notice</string>
+</resources>
